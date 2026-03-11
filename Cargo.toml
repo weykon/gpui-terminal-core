@@ -1,0 +1,17 @@
+[package]
+name = "gpui-terminal-core"
+version = "0.1.0"
+edition = "2021"
+authors = ["weykon"]
+license = "MIT"
+description = "Pure Rust VT100 terminal emulator — zero GUI deps, usable in any Rust project"
+keywords = ["terminal", "vt100", "emulator", "ansi", "pty"]
+repository = "https://github.com/weykon/gpui-terminal-core"
+
+[dependencies]
+vte = "0.15"
+log = "0.4"
+serde = { version = "1", features = ["derive"] }
+portable-pty = "0.8"
+unicode-width = "0.2"
+anyhow = "1.0"
